@@ -19,7 +19,6 @@ I'm obsessed with cybersecurity, reverse engineering, and figuring out how thing
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell">
   <img src="https://img.shields.io/badge/Reverse%20Engineering-0D7377?style=for-the-badge" alt="Reverse Engineering">
   <img src="https://img.shields.io/badge/Malware%20Analysis-B62324?style=for-the-badge" alt="Malware Analysis">
 </div>

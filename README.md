@@ -2,10 +2,6 @@
   <img src="sem-oi-banner.png" width="100%" alt="Banner">
 </div>
 
-<div align="center">
-  <img src="who-am-i.png" width="100%" alt="WHO...AM I?">
-</div>
-
 ## 🧠 Know About Me
 
 <img align="right" width="170" src="lain.gif" alt="Lain anime GIF">
@@ -18,6 +14,16 @@ By night, I'm feeding suspicious binaries to Ghidra, writing Python scripts to a
 I'm obsessed with cybersecurity, reverse engineering, and figuring out how things fail — so I can make them safer.
 
 <br clear="right"/>
+
+## 🛠️ Arsenal
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell">
+  <img src="https://img.shields.io/badge/Ghidra-6E40C9?style=for-the-badge" alt="Ghidra">
+  <img src="https://img.shields.io/badge/Reverse%20Engineering-0D7377?style=for-the-badge" alt="Reverse Engineering">
+  <img src="https://img.shields.io/badge/Malware%20Analysis-B62324?style=for-the-badge" alt="Malware Analysis">
+</div>
 
 ## 🔥 Top Projects
 

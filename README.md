@@ -26,7 +26,3 @@ Open to conversations about cybersecurity, reverse engineering, Python, and stra
 
 > Code is never finished. It only becomes slightly less broken over time.
 > Every commit is a small apology to my future self.
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NokiBad&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats">
-</div>

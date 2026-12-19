@@ -2,7 +2,13 @@
   <img src="sem-oi-banner.png" width="100%" alt="Banner">
 </div>
 
+<div align="center">
+  <img src="who-am-i.png" width="100%" alt="WHO...AM I?">
+</div>
+
 ## 🧠 Know About Me
+
+<img align="right" width="170" src="lain.gif" alt="Lain anime GIF">
 
 **Hey there!**
 
@@ -10,6 +16,8 @@ By day, I look like a normal person who understands computers.
 By night, I'm feeding suspicious binaries to Ghidra, writing Python scripts to automate the boring parts, and politely interrogating malware samples about what they're trying to do.
 
 I'm obsessed with cybersecurity, reverse engineering, and figuring out how things fail — so I can make them safer.
+
+<br clear="right"/>
 
 ## 🔥 Top Projects
 
